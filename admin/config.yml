@@ -1,0 +1,144 @@
+backend:
+  name: turbo-github
+  turbo_site_id: __DECAP_TURBO_SITE_ID__
+  branch: main
+  squash_merges: true
+  deploy_status: false
+
+# The public build replaces the placeholder from the non-secret GitHub Actions
+# variable DECAP_TURBO_SITE_ID. Never put GitHub tokens in this file.
+local_backend: true
+publish_mode: editorial_workflow
+site_url: https://www.6smyopia.com
+display_url: https://www.6smyopia.com
+locale: zh_Hans
+search: true
+show_preview_links: false
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+media_folder: "images/journal"
+public_folder: "/images/journal"
+media_processing:
+  enabled: true
+  format:
+    enabled: true
+    default: webp
+  quality: 82
+  strip_metadata: true
+  width: 1600
+collections:
+  - name: journal
+    label: Journal 文章
+    label_singular: Journal 文章
+    description: 人工与 AI 共用这一份内容模型。先存草稿，医学内容经林荣霖审核后，将状态改为“已发布”并填写审核信息，再执行 Publish。
+    folder: content/articles
+    create: true
+    delete: false
+    extension: md
+    format: yaml-frontmatter
+    slug: "{{slug}}"
+    slug_collision: reject
+    preview_path: "journal/{{slug}}/"
+    summary: "{{title}} · {{status}} · {{date}}"
+    sortable_fields:
+      - field: date
+        label: 文章日期
+        default_sort: desc
+      - title
+      - status
+    view_filters:
+      - label: 草稿
+        field: status
+        pattern: draft
+      - label: 已发布
+        field: status
+        pattern: published
+    editor:
+      preview: true
+      notes: true
+    fields:
+      - label: 标题（英文，10–90 字符）
+        name: title
+        widget: string
+        pattern: ['^.{10,90}$', '标题需为 10–90 个字符']
+      - label: 摘要（英文，50–170 字符）
+        name: description
+        widget: text
+        pattern: ['^[\s\S]{50,170}$', '摘要需为 50–170 个字符']
+        hint: 显示在文章中心、搜索结果和搜索引擎摘要中。
+      - label: 文章日期
+        name: date
+        widget: datetime
+        date_format: YYYY-MM-DD
+        time_format: false
+        picker_utc: true
+        default: "{{now}}"
+      - label: 更新日期（可选）
+        name: updated
+        widget: datetime
+        date_format: YYYY-MM-DD
+        time_format: false
+        picker_utc: true
+        required: false
+      - label: 分类
+        name: category
+        widget: select
+        options: [Parents Ask, Research, Case Notes, 6S Method, Clinic Updates]
+        default: Parents Ask
+      - label: 搜索标签（1–8 个）
+        name: tags
+        widget: list
+        min: 1
+        max: 8
+        default: [myopia]
+      - label: 封面图（可选，≤2MB）
+        name: image
+        widget: image
+        required: false
+        media_library:
+          config:
+            max_file_size: 2000000
+        hint: 自动压缩为 WebP、移除照片元数据，最长边限制为 1600px。
+      - label: 封面图替代文字（有封面时必填）
+        name: image_alt
+        widget: string
+        required: false
+      - label: 参考文献（Research 发布时至少 1 条）
+        name: references
+        widget: list
+        required: false
+        fields:
+          - {label: 文献标题, name: title, widget: string}
+          - {label: HTTPS 链接 / DOI, name: url, widget: string, pattern: ['^https://.+', '必须使用 HTTPS 链接']}
+      - label: 内容状态
+        name: status
+        widget: select
+        options:
+          - {label: 草稿（不公开）, value: draft}
+          - {label: 已发布（审核后）, value: published}
+        default: draft
+        hint: AI 只能提交 draft。人工审核完成后才能改为 published。
+      - label: 医学审核人
+        name: reviewed_by
+        widget: select
+        required: false
+        options: [Linco Lin]
+        hint: 公开发布前必须由林荣霖本人审核并选择此项。
+      - label: 审核日期
+        name: reviewed_on
+        widget: datetime
+        date_format: YYYY-MM-DD
+        time_format: false
+        picker_utc: true
+        required: false
+      - label: 语言
+        name: language
+        widget: hidden
+        default: en
+      - label: 正文（Markdown）
+        name: body
+        widget: markdown
+        modes: [raw]
+        hint: 从二级标题 ## 开始，不要写一级标题，不要粘贴 HTML。红光、阿托品等内容会自动接受合规检查。

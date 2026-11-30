@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>6S 文章发布后台</title>
+  <style>
+    :root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#14332d;background:#f5f5f7}*{box-sizing:border-box}body{margin:0}.setup{max-width:760px;margin:7vh auto;padding:36px;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:18px}.setup h1{font-size:30px;letter-spacing:-.02em;margin:0 0 12px}.setup p,.setup li{line-height:1.75;color:#555}.setup ol{padding-left:23px}.setup code{background:#f0f3f2;padding:2px 6px;border-radius:4px;overflow-wrap:anywhere}.setup a{color:#217d70}.notice{border-left:3px solid #2e9c8c;padding:10px 16px;background:#f0faf7;margin:22px 0}.small{font-size:13px;color:#777}#cms-root{display:none}.configured #cms-root{display:block}.configured .setup{display:none}
+  </style>
+</head>
+<body>
+  <section class="setup" id="setup">
+    <p>6S MYOPIA · CONTENT DESK</p>
+    <h1>文章后台还差一次授权配置</h1>
+    <p>代码已经就位，但尚未连接你的 GitHub 仓库。为保护网站，本页面不会接受或保存 GitHub 密码、Token。</p>
+    <div class="notice"><strong>只需配置一次：</strong>完成后，每周打开 <code>/admin/</code> 即可写文章、传图、存草稿和审核发布，不再上传整站 ZIP。</div>
+    <ol>
+      <li>按交付说明创建 Decap Turbo 组织，连接 GitHub 仓库 <code>linco1823-6smyopia/6smyopia-site</code>，分支选 <code>main</code>。</li>
+      <li>Admin URL 填 <code>https://www.6smyopia.com/admin/</code>，Config path 填 <code>admin/config.yml</code>。</li>
+      <li>复制 Site ID，填到 GitHub 仓库的 Actions 变量 <code>DECAP_TURBO_SITE_ID</code>。它不是密码，不要填入任何 Token。</li>
+      <li>重新运行一次 Deploy to Aliyun，随后刷新本页，按钮会变成 <strong>Login with Turbo</strong>。</li>
+    </ol>
+    <p class="small">公开网站和 AI 草稿构建不受此配置影响；未配置前不会显示一个无法使用的假登录按钮。</p>
+    <p class="small" id="diagnostic"></p>
+  </section>
+  <div id="cms-root"></div>
+  <script>
+    (async function(){
+      const diagnostic=document.getElementById('diagnostic');
+      try{
+        const response=await fetch('/admin/config.yml',{cache:'no-store'});
+        if(!response.ok) throw new Error('config.yml HTTP '+response.status);
+        const config=await response.text();
+        if(config.includes('__DECAP_TURBO_SITE_ID__')){
+          diagnostic.textContent='当前状态：等待 DECAP_TURBO_SITE_ID。';
+          return;
+        }
+        document.body.classList.add('configured');
+        const script=document.createElement('script');
+        script.src='https://cdn.jsdelivr.net/npm/decap-cms@^3.17.0/dist/decap-cms.js';
+        script.onload=function(){
+          window.CMS.registerPreviewStyle('/assets/journal.css');
+        };
+        script.onerror=function(){document.body.classList.remove('configured');diagnostic.textContent='Decap CMS 加载失败，请检查网络后刷新。';};
+        document.head.appendChild(script);
+      }catch(error){
+        diagnostic.textContent='配置读取失败：'+error.message;
+      }
+    })();
+  </script>
+</body>
+</html>
