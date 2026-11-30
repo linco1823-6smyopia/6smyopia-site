@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script type="<script type="application/ld+json">
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -1525,7 +1525,7 @@ a:focus-visible{outline:2px solid var(--pine-dark);outline-offset:3px;border-rad
 .nav{position:fixed;top:0;left:0;right:0;z-index:100;height:52px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--hairline)}
 .nav-inner{max-width:1024px;margin:0 auto;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 24px}
 .wordmark{font-weight:600;font-size:17px;letter-spacing:-0.01em;color:var(--ink-green)}
-.wordmark span{color:var(--pine-dark)}
+.wordmark{white-space:nowrap;flex-shrink:0}.nav-cta{white-space:nowrap}.wordmark span{color:var(--pine-dark)}
 .nav-links{display:flex;align-items:center;gap:28px;list-style:none}
 .nav-links a{font-size:13px;color:var(--ink);opacity:.85;transition:opacity .2s}
 .nav-links a:hover{opacity:1}
@@ -1638,6 +1638,8 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
     <ul class="nav-links">
       <li><a href="/#start">Start Here</a></li>
       <li><a href="/#method">Method</a></li>
+      <li><a href="/tools/">Tools</a></li>
+      <li><a href="/data/">Data</a></li>
       <li><a href="/#parents-ask">Parents Ask</a></li>
       <li><a href="/#book">Book</a></li>
       <li><a class="nav-cta" href="https://app.6smyopia.com">Free Tracker</a></li>
@@ -1673,6 +1675,7 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
   <span class="lib-stat">Updated October 2026</span>
 </div>
 <div class="lib-pills"><a class="lib-pill" href="#myopia-epidemiology">Myopia Epidemiology</a> <a class="lib-pill" href="#mechanisms-of-myopia-onset">Mechanisms of Myopia Onset</a> <a class="lib-pill" href="#outdoor-activity-for-myopia-prevention-control">Outdoor Activity for Myopia Prevention &amp; Control</a> <a class="lib-pill" href="#light-environment-illumination">Light Environment &amp; Illumination</a> <a class="lib-pill" href="#low-level-red-light-therapy">Low-Level Red-Light Therapy</a> <a class="lib-pill" href="#vision-function-training">Vision Function Training</a> <a class="lib-pill" href="#nutritional-supplementation">Nutritional Supplementation</a> <a class="lib-pill" href="#comprehensive-intervention-personalized-management">Comprehensive Intervention &amp; Personalized Management</a> <a class="lib-pill" href="#risks-of-myopia-related-complications">Risks of Myopia-Related Complications</a> <a class="lib-pill" href="#outdoor-light-exposure-and-the-choroid">Outdoor Light Exposure and the Choroid</a></div>
+<div class="rule-card measurement-pathway"><h3>Evidence → reference → calculate → cases → save</h3><p>Move from the research to the public reference tables and calculators without entering or uploading a child's data. Open the tracker only if you choose to save a series and manage follow-up reminders.</p><p><a href="/data/normal-axial-length-by-age.html">Complete age-by-age table</a> · <a href="/tools/axial-length-projector.html">Current percentile &amp; age-18 scenario</a> · <a href="/tools/axial-growth-rate-calculator.html">Two-visit annualized rate</a> · <a href="/case/">Case files</a> · <a href="https://app.6smyopia.com">Save in the 6S tracker</a></p></div>
 <h2 class="lib-h2" id="myopia-epidemiology">Myopia Epidemiology <span class="lib-count">2</span></h2>
 <ol class="ref-list">
 <li class="ref-item" id="ref-1">
@@ -2401,6 +2404,8 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
       <a href="/#method">The 6S Method</a>
       <a href="/#parents-ask">Parents Ask</a>
       <a href="/#book">The Book</a>
+      <a href="/tools/">Free Tools</a>
+      <a href="/data/">Reference Data</a>
       <a href="https://app.6smyopia.com">Free Tracker</a>
       <a href="/about.html">About Linco</a>
       <a href="/research/evidence-library.html">Evidence Library</a>
@@ -2421,6 +2426,11 @@ document.documentElement.classList.add('js');
     els.forEach(function(el){io.observe(el);});
   }else{els.forEach(function(el){el.classList.add('in');});}
   var INDEX=[
+    {section:'Tools',title:'Free axial length tools',url:'/tools/',excerpt:'One-measurement percentile and two-visit annualized growth calculators.',tags:'free tools calculator percentile annualized growth rate axial length'},
+    {section:'Tools',title:'Current percentile & age-18 scenario',url:'/tools/axial-length-projector.html',excerpt:'Estimate a current lane from one measurement using the original reference arrays.',tags:'percentile projector age 18 scenario current axial length cream chinese'},
+    {section:'Tools',title:'Two-visit annualized growth rate',url:'/tools/axial-growth-rate-calculator.html',excerpt:'Calculate mm change and mm/year between two examination dates.',tags:'two visits annualized growth rate calculator mm year axial change'},
+    {section:'Data',title:'Normal axial length by age: P5–P95',url:'/data/normal-axial-length-by-age.html',excerpt:'Complete original CREAM 6–18 and Chinese 3–18 reference tables.',tags:'normal axial length age table percentiles p5 p50 p95 cream chinese reference'},
+    {section:'Data',title:'Reference data library',url:'/data/',excerpt:'Public axial-length and growth-rate reference tables.',tags:'data reference library axial length growth tables'},
     {section:'Parents Ask',title:'Is red light therapy safe?',url:'/qa/red-light-therapy-safety.html',excerpt:'What the trials show, and the monitoring that makes it responsible.',tags:'red light rlrl safety 650nm therapy retina oct'},
     {section:'Data',title:'Axial growth rate by age',url:'/data/axial-growth-rate-by-age.html',excerpt:'How fast is too fast? The age-by-age reference numbers.',tags:'growth rate mm per year age reference physiological normal data'},
     {section:'Research',title:'5+ years of defocus-lens data',url:'/research/dims-five-year-data.html',excerpt:'The long-term DIMS and Stellest evidence, translated for parents.',tags:'dims hal stellest five year long term research fda defocus'},

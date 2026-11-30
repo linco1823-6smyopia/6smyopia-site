@@ -96,7 +96,7 @@ a:focus-visible{outline:2px solid var(--pine-dark);outline-offset:3px;border-rad
 .nav{position:fixed;top:0;left:0;right:0;z-index:100;height:52px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--hairline)}
 .nav-inner{max-width:1024px;margin:0 auto;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 24px}
 .wordmark{font-weight:600;font-size:17px;letter-spacing:-0.01em;color:var(--ink-green)}
-.wordmark span{color:var(--pine-dark)}
+.wordmark{white-space:nowrap;flex-shrink:0}.nav-cta{white-space:nowrap}.wordmark span{color:var(--pine-dark)}
 .nav-links{display:flex;align-items:center;gap:28px;list-style:none}
 .nav-links a{font-size:13px;color:var(--ink);opacity:.85;transition:opacity .2s}
 .nav-links a:hover{opacity:1}
@@ -183,6 +183,8 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
     <ul class="nav-links">
       <li><a href="/#start">Start Here</a></li>
       <li><a href="/#method">Method</a></li>
+      <li><a href="/tools/">Tools</a></li>
+      <li><a href="/data/">Data</a></li>
       <li><a href="/#parents-ask">Parents Ask</a></li>
       <li><a href="/#book">Book</a></li>
       <li><a class="nav-cta" href="https://app.6smyopia.com">Free Tracker</a></li>
@@ -209,6 +211,8 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
 <p class="context-note">You have the report in your hand, and one number on it decides whether you sleep tonight. Here is how to read it.</p>
 <div class="answer-box"><strong>Typical 7-year-old eyes measure roughly 22.0–23.3 mm</strong> — boys average about half a millimeter longer than girls, and healthy eyes vary widely. <strong>A single reading cannot diagnose anything.</strong> What separates normal from worrying is the <em>speed of change</em>: a 7-year-old gaining more than about 0.2–0.3 mm per year is likely drifting toward myopia, wherever the curve sits today.</div>
 
+<p class="context-note"><strong>Use the original reference data directly:</strong> open the <a href="/data/normal-axial-length-by-age.html">complete age-by-age axial-length tables</a>, estimate a <a href="/tools/axial-length-projector.html">current percentile and age-18 scenario</a>, or calculate change from two visits with the <a href="/tools/axial-growth-rate-calculator.html">annualized growth-rate calculator</a>.</p>
+
 <h2>The reference numbers</h2>
 <p>Large studies of children who stayed non-myopic give us a working map. Pooled analyses of thousands of emmetropic (non-myopic) children — both East Asian and European — put the average axial length at age 6–7 around <strong>22.6–23.0 mm for boys and 22.5–22.7 mm for girls</strong>, with a normal spread of roughly ±0.6 mm. Eyes then grow slowly: about 0.15 mm per year at this age, tapering toward zero by the mid-teens.</p>
 <p>Two reasons not to panic over a single number:</p>
@@ -228,7 +232,7 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
 
 <h2>And the other number worth keeping: hyperopic reserve</h2>
 <p>A 7-year-old should still have some "savings" of farsightedness — typically around +1.00 D of cycloplegic refraction. A child whose reserve is spent (plano or minus) but whose axial length is still normal is standing at the edge of myopia. That is precisely the moment prevention works best — the cheapest myopia is the one that never starts.</p>
-<div class="cta-band"><h2>Is your 7-year-old inside the normal range?</h2><p>Enter one measurement and the free tracker shows the percentile — enter two, and it shows the speed.</p><div class="cta-links"><a class="chevron" href="https://app.6smyopia.com">Check the number free <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a><a class="chevron" href="/cheat-sheet/">Get the free Cheat Sheet <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a></div></div><p class="context-note" style="margin-top:28px">Evidence base for this page (growth norms and epidemiology): <a href="/research/evidence-library.html#ref-2">#2</a> · <a href="/research/evidence-library.html#ref-3">#3</a> · <a href="/research/evidence-library.html#ref-26">#26</a> — full citations and DOI links in our <a href="/research/evidence-library.html">Evidence Library</a>.</p>
+<div class="cta-band"><h2>Want to save the next measurements?</h2><p>Check the public reference or calculator first. Open the free tracker when you choose to save a series, review the curve and manage follow-up.</p><div class="cta-links"><a class="chevron" href="https://app.6smyopia.com">Open the free tracker <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a><a class="chevron" href="/cheat-sheet/">Get the free Cheat Sheet <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a></div></div><p class="context-note" style="margin-top:28px">Evidence base for this page (growth norms and epidemiology): <a href="/research/evidence-library.html#ref-2">#2</a> · <a href="/research/evidence-library.html#ref-3">#3</a> · <a href="/research/evidence-library.html#ref-26">#26</a> — full citations and DOI links in our <a href="/research/evidence-library.html">Evidence Library</a>.</p>
 </article>
 <p class="byline">By <a href="/about.html" rel="author">Linco</a> · 25 years in children's myopia prevention, creator of the 6S Method · This page is educational content, not medical advice.</p>
 <section class="related container-read"><p class="eyebrow">Keep reading</p><div class="related-grid"><a class="related-card" href="/qa/what-is-axial-length.html"><h3>What is axial length — and why does it matter more than the eye chart?</h3><p>The one number every parent must track.</p></a><a class="related-card" href="/data/axial-growth-rate-by-age.html"><h3>Average axial growth rate by age</h3><p>How fast is too fast? The reference numbers.</p></a><a class="related-card" href="/qa/failed-vision-screening-first-24-hours.html"><h3>Just failed a vision screening? The first 24 hours</h3><p>Three things to do — and three to never do.</p></a></div></section></main><footer>
@@ -238,6 +242,8 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
       <a href="/#method">The 6S Method</a>
       <a href="/#parents-ask">Parents Ask</a>
       <a href="/#book">The Book</a>
+      <a href="/tools/">Free Tools</a>
+      <a href="/data/">Reference Data</a>
       <a href="https://app.6smyopia.com">Free Tracker</a>
       <a href="/about.html">About Linco</a>
       <a href="/research/evidence-library.html">Evidence Library</a>
@@ -258,6 +264,11 @@ document.documentElement.classList.add('js');
     els.forEach(function(el){io.observe(el);});
   }else{els.forEach(function(el){el.classList.add('in');});}
   var INDEX=[
+    {section:'Tools',title:'Free axial length tools',url:'/tools/',excerpt:'One-measurement percentile and two-visit annualized growth calculators.',tags:'free tools calculator percentile annualized growth rate axial length'},
+    {section:'Tools',title:'Current percentile & age-18 scenario',url:'/tools/axial-length-projector.html',excerpt:'Estimate a current lane from one measurement using the original reference arrays.',tags:'percentile projector age 18 scenario current axial length cream chinese'},
+    {section:'Tools',title:'Two-visit annualized growth rate',url:'/tools/axial-growth-rate-calculator.html',excerpt:'Calculate mm change and mm/year between two examination dates.',tags:'two visits annualized growth rate calculator mm year axial change'},
+    {section:'Data',title:'Normal axial length by age: P5–P95',url:'/data/normal-axial-length-by-age.html',excerpt:'Complete original CREAM 6–18 and Chinese 3–18 reference tables.',tags:'normal axial length age table percentiles p5 p50 p95 cream chinese reference'},
+    {section:'Data',title:'Reference data library',url:'/data/',excerpt:'Public axial-length and growth-rate reference tables.',tags:'data reference library axial length growth tables'},
     {section:'Parents Ask',title:'Is red light therapy safe?',url:'/qa/red-light-therapy-safety.html',excerpt:'What the trials show, and the monitoring that makes it responsible.',tags:'red light rlrl safety 650nm therapy retina oct'},
     {section:'Data',title:'Axial growth rate by age',url:'/data/axial-growth-rate-by-age.html',excerpt:'How fast is too fast? The age-by-age reference numbers.',tags:'growth rate mm per year age reference physiological normal data'},
     {section:'Research',title:'5+ years of defocus-lens data',url:'/research/dims-five-year-data.html',excerpt:'The long-term DIMS and Stellest evidence, translated for parents.',tags:'dims hal stellest five year long term research fda defocus'},
