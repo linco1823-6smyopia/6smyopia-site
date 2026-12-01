@@ -1,7 +1,7 @@
 ---
 title: "How to Read Your Child's Axial Length: From One Scan to a Growth Rate"
 description: "One scan shows where your child's eye is today. Two show how fast it grows. Learn to read both, understand reference bands, and when to see your eye doctor."
-date: 2026-12-01
+date: 2026-11-30
 category: Parents Ask
 tags:
   - axial length
@@ -20,97 +20,95 @@ references:
 
 ## The short answer
 
-A single axial length measurement tells you **where your child's eye is today** compared with other children of the same age and sex. It cannot tell you how fast the eye is growing. For that you need at least two measurements taken on different dates.
+A single axial length measurement tells you **where your child's eye is today** within a reference population for the same age and, where applicable, the same sex. It cannot tell you how fast the eye is growing. For that, you need at least two measurements taken on different dates.
 
-One scan is a snapshot. Two scans make a rate. Three or more make a trend.
+One scan is a snapshot. Two scans describe an interval rate. Three or more help you review a trend.
 
 ## Key definitions
 
-- **Axial length (AL):** the distance from the front of the eye to the retina, measured in millimetres (mm).
-- **Percentile:** the position of a measurement within a reference population of the same age and sex.
-- **Annual growth rate:** axial length change per year, calculated from two dated measurements (mm/year).
-- **Trend:** a pattern across three or more measurements over time.
+- **Axial length (AL):** an optical measurement of the eye's front-to-back length, reported in millimetres (mm).
+- **Percentile:** the position of a measurement within a reference population. P50 is the middle of that population; a percentile is not a diagnosis.
+- **Annualized rate:** the change between two dated measurements, scaled to a 365.25-day year and reported in mm/year. It does not assume that the eye grew at a constant speed every month.
+- **Trend:** a pattern reviewed across three or more measurements over time.
 
 ## What one scan can and cannot tell you
 
-Axial length normally increases as a child grows. When you enter a single measurement into a percentile tool, you get:
+Axial length usually increases as a child grows. A single measurement can establish a baseline and show where the result sits within an age-appropriate reference range. It can also help you decide which follow-up records to keep.
 
-- the child's position within a reference band (for example P5 to P95) for their age, sex and reference population;
-- a comparison with same-aged peers;
-- a baseline you can return to later.
+A single scan cannot establish a growth rate, show whether growth is accelerating or slowing, prove that an intervention is working, or determine a glasses prescription.
 
-What one scan cannot give you:
+Reference populations matter. On this site, the CREAM European/Australian tables cover ages 6–18 by sex, while the Chinese reference is sex-combined for ages 3–18. These ranges describe populations; they are not universal targets for every child. Use the [Normal Axial Length by Age table](/data/normal-axial-length-by-age.html) to check the original values and their limits.
 
-- a growth rate;
-- a direction — speeding up, steady, or slowing down;
-- any conclusion about whether an intervention is working.
-
-A single measurement is useful, but it is only the starting point.
-
-## From two scans to an annual growth rate
+## From two scans to an annualized rate
 
 The rate between two visits is calculated as:
 
-**Annual growth rate (mm/year) = (AL2 - AL1) / (days between visits / 365.25)**
+**Annualized rate (mm/year) = (AL₂ − AL₁) ÷ (days between visits ÷ 365.25)**
 
-Each eye should be calculated separately. The left and right eyes can grow at different speeds, and averaging them hides that difference.
+Calculate each eye separately. The left and right eyes can change at different rates, and averaging them can hide that difference.
 
-The time between the two scans matters. A very short interval — a few weeks, for example — sits within the range of normal measurement variation. Over-reading a short interval is a common mistake. Longer intervals, typically three to six months or more as recommended by the treating clinician, give a more stable rate.
+The interval matters. With a very short interval, measurement variability can make a small change look much larger after annualization. A longer interval—typically at least three months, or as recommended by the treating clinician—provides a more useful interval estimate.
 
-Use the [Axial Growth Rate Calculator](/tools/axial-growth-rate-calculator.html) to compute the interval, each eye's change and the annualised rate from two dated measurements. Your individual numbers stay in your browser; they are not written into the page URL or sent to a server.
+Use the [Axial Growth Rate Calculator](/tools/axial-growth-rate-calculator.html) to calculate the interval change and annualized rate for each eye. It asks for visits at least 90 days apart. Your entries stay in the browser: the public calculator does not save them, submit them to a server, or add them to the page URL.
+
+A negative change is not automatically a treatment effect. Device differences, measurement conditions and ordinary variability should be considered before interpreting a small change in either direction.
 
 ## How to read the result against reference bands
 
-A rate has no meaning until you compare it with children of the same age.
+To interpret a rate, compare it with age-appropriate reference ranges while also considering the child's examination history and measurement conditions.
 
-In a study of European children, Tideman and colleagues reported that between ages 6 and 9:
+In a [study of European children](https://doi.org/10.1111/aos.13603), Tideman and colleagues reported the following mean axial growth rates between ages 6 and 9:
 
 | Group | Mean axial growth, ages 6 to 9 |
-|:--|:--|
+| --- | --- |
 | Children who remained hyperopic | about 0.15 mm per year |
 | Children who remained emmetropic | about 0.19 mm per year |
 | Children who became myopic | about 0.34 mm per year |
 
-These are group averages from a research cohort, not targets for an individual child. They explain why clinicians look at the rate, not just the number.
+These are group averages from one research cohort, not targets for an individual child or universal diagnostic thresholds. They show why it is useful to examine change over time rather than relying on one number alone.
 
-The [Normal Axial Length by Age table](/data/normal-axial-length-by-age.html) gives P5 to P95 reference values by age and sex. The [Axial Growth Rate by Age data page](/data/axial-growth-rate-by-age.html) explains the growth-rate reference ranges and their limits. Together they answer "normal axial length by age" and "how much should axial length grow per year" in one place.
+Axial length is also relevant beyond childhood progression. In a large European cohort, longer axial length was associated with a higher risk of uncorrectable visual impairment in later life ([Tideman et al., JAMA Ophthalmology 2016](https://doi.org/10.1001/jamaophthalmol.2016.4009)). That is a population-level association, not a prediction about an individual child.
 
-Use neutral language when you read a result:
+The [Axial Growth Rate by Age data page](/data/axial-growth-rate-by-age.html) explains the physiological reference bands used on this site. It also separates those bands from the on-treatment working targets and fast-growth flags. Working targets are clinical reference rules, not promises of an individual outcome.
 
-- within the reference band;
-- above the physiological reference band;
-- above the working monitoring target;
-- fast-growth flag.
+Use neutral language when reading a result: within the reference band, above the reference band, or flagged for faster growth. If a child is already receiving myopia-control treatment, discuss any working target with the treating clinician. A single number or colour is not a diagnosis.
 
-A single number or colour is not a diagnosis.
+For an age-specific example, see [Normal axial length at age 7](/qa/normal-axial-length-7-year-old.html). It demonstrates why age, reference population and the child's full examination all matter.
 
 ## Why three or more visits matter
 
-Two points give you one rate. Three or more points start to show a pattern: is growth accelerating, staying steady, or slowing down?
+Two points provide one interval rate. Three or more points help you review whether the pattern is accelerating, staying relatively steady or slowing. They do not remove uncertainty, but they provide more context than a single interval.
 
-This is why a home record matters more than any single clinic visit. Using the same measurement device, recording each eye separately and keeping a consistent interval makes the numbers comparable.
+Whenever possible, use the same measurement device, record each eye separately and keep the exact examination dates. Also note the device and measurement conditions. Visits do not need to be spaced identically: the dates allow each interval to be calculated correctly.
 
-The free tracker on [app.6smyopia.com](https://app.6smyopia.com/) lets you save a baseline, add each follow-up measurement and watch the curve build over time. You can view a result without an account; you only need to sign in when you want to save and track.
+The free tracker on [app.6smyopia.com](https://app.6smyopia.com/) lets you save a baseline, add each follow-up measurement and review the curve as it builds over time. Sign in when you want to save your records and return to them later.
+
+## Where the age-18 scenario fits
+
+A current percentile and an interval growth rate answer different questions. The percentile describes today's position; the rate describes change between two visits. Neither is a complete prediction of the future.
+
+The [Axial Length Projector](/tools/axial-length-projector.html) explores what an age-18 value could look like **if the current percentile were maintained**. That assumption makes it a scenario for discussion, not a clinical forecast or a promise about an individual child's future vision.
 
 ## When to take these records to your eye doctor
 
-Bring your dated measurements and the calculated rates to your next appointment. That gives the clinician a more useful picture than a single number.
+Bring the dated measurements, device information and calculated interval rates to the next appointment. This gives the clinician a more useful history than an isolated number.
 
-Ask your eye doctor:
+You can ask:
 
-- Is this rate within the expected range for my child's age?
-- Are the two eyes growing at similar speeds?
-- Was the same device used for each measurement?
+- Is this interval rate within the expected range for my child's age and examination history?
+- Are the two eyes changing at similar rates?
+- Were the measurements taken under comparable conditions?
 - How often should we repeat the measurement?
 
-Axial length is one part of the picture. It does not replace a cycloplegic refraction, and it cannot by itself determine your child's prescription. Corneal curvature and the lens also contribute to refractive error. Refraction must be measured directly.
+Axial length is one part of the examination. It does not replace cycloplegic refraction, and it cannot by itself determine a child's prescription. Corneal curvature and the crystalline lens also contribute to refractive error, so refraction must be measured directly.
 
-## Where to go next
+If measurements repeatedly show rapid elongation, if the two eyes differ substantially, or if you notice a change in vision, arrange a professional review rather than trying to interpret the numbers alone.
 
-- [Normal Axial Length by Age](/data/normal-axial-length-by-age.html) — P5 to P95 reference table
-- [Axial Growth Rate Calculator](/tools/axial-growth-rate-calculator.html) — calculate a rate from two visits
-- [Axial Length Projector](/tools/axial-length-projector.html) — see a percentile-based scenario to age 18
-- [Evidence Library](/research/evidence-library.html) — sources behind these reference ranges
+## A calm way to use the numbers
+
+Start with one well-recorded baseline. Add a second dated measurement to describe the interval. Build a longer series before drawing conclusions about a trend. Then take that record—not just a single colour or label—to a qualified eye care professional.
+
+The purpose of tracking is not to make every small fluctuation frightening. It is to make the next conversation clearer, better documented and more useful.
 
 ## Medical disclaimer
 
