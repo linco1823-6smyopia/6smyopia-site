@@ -9,8 +9,10 @@ tags:
   - growth rate
   - eye tracking
   - parents
-status: draft
+status: published
 language: en
+reviewed_by: Linco Lin
+reviewed_on: 2026-12-02
 references:
   - title: "Axial length growth and the risk of developing myopia in European children (Acta Ophthalmologica, 2018)"
     url: "https://doi.org/10.1111/aos.13603"
