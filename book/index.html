@@ -17,13 +17,45 @@
       "@type": "Book",
       "@id": "https://www.6smyopia.com/book/#book",
       "name": "No More Myopia Panic",
-      "bookFormat": "https://schema.org/EBook",
       "inLanguage": "en",
+      "datePublished": "2026-09-01",
       "author": { "@id": "https://www.6smyopia.com/about.html#linco" },
       "url": "https://www.6smyopia.com/book/",
       "image": "https://www.6smyopia.com/images/book-cover.jpg",
-      "sameAs": "https://www.amazon.com/dp/B0HJQLF784",
-      "description": "The complete 6S Method for childhood myopia prevention and control: six defense layers organized around axial length, with 9 real-family case files and 19 ready-to-use tools."
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q141555460",
+        "https://www.goodreads.com/book/show/258907361"
+      ],
+      "description": "The complete 6S Myopia method for childhood myopia prevention and control: six defense layers organized around axial length, with 9 real-family case files and 19 ready-to-use tools.",
+      "hasPart": [
+        {
+          "@type": "Book",
+          "name": "No More Myopia Panic (Kindle edition)",
+          "bookFormat": "https://schema.org/EBook",
+          "url": "https://www.amazon.com/dp/B0HJQLF784",
+          "offers": {
+            "@type": "Offer",
+            "price": "0.99",
+            "priceCurrency": "USD",
+            "priceValidUntil": "2027-03-04",
+            "url": "https://www.amazon.com/dp/B0HJQLF784",
+            "availability": "https://schema.org/InStock"
+          }
+        },
+        {
+          "@type": "Book",
+          "name": "No More Myopia Panic (Paperback)",
+          "bookFormat": "https://schema.org/Paperback",
+          "url": "https://www.amazon.com/dp/B0HJQLF784",
+          "offers": {
+            "@type": "Offer",
+            "price": "19.99",
+            "priceCurrency": "USD",
+            "url": "https://www.amazon.com/dp/B0HJQLF784",
+            "availability": "https://schema.org/InStock"
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -127,7 +159,7 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
 .js .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
 @media (max-width:820px){.article{padding:48px 24px 64px}.step{grid-template-columns:48px 1fr;gap:16px}.related-grid{grid-template-columns:1fr}.level-table{display:block;overflow-x:auto}}
-@media (max-width:640px){.nav-links a:not(.nav-cta){display:none}}
+@media (max-width:640px){.nav-links a:not(.nav-cta):not(.nav-sample){display:none}}
 
 .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 56px}
 .stat-card{background:var(--gray-bg);border-radius:var(--radius-md);padding:24px}
@@ -167,6 +199,7 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
       <li><a href="/tools/">Tools</a></li>
       <li><a href="/data/">Data</a></li>
       <li><a href="/#parents-ask">Parents Ask</a></li>
+      <li><a class="nav-sample" href="/sample/">Free Sample</a></li>
       <li><a href="/journal/">Journal</a></li>
       <li><a href="/#book">Book</a></li>
       <li><a class="nav-cta" href="https://app.6smyopia.com">Free Tracker</a></li>
@@ -188,11 +221,17 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
   <p class="breadcrumb"><a href="/">Home</a> › The Book</p>
   <p class="eyebrow">The Book</p>
   <h1>No More Myopia Panic.</h1>
-  <p class="context-note">The complete 6S Method in print — by Linco, a vision specialist who has guided 10,000+ families over 25 years, including his own two sons.</p>
+  <p class="context-note">The complete 6S Myopia method in print — by Linco, a vision specialist who has guided 10,000+ families over 25 years, including his own two sons.</p>
+
+  <div class="promo-banner" style="background:var(--ink-green);color:#fff;border-radius:var(--radius-md);padding:20px 26px;margin-bottom:32px">
+    <strong style="font-size:16px">Three-month Kindle offer: US$0.99</strong>
+    <span style="display:block;font-size:14px;color:rgba(255,255,255,.78);margin-top:4px">December 3, 2026–March 4, 2027. Regular price US$9.99.</span>
+  </div>
 
   <div class="book-grid">
     <div>
       <img class="book-cover" src="/images/book-cover.jpg" alt="Cover of No More Myopia Panic by Linco" width="300" height="480">
+      <p style="margin-top:16px"><a class="chevron" href="/sample/">Download the free sample <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a></p>
     </div>
     <div>
       <div class="answer-box" style="margin-bottom:32px">
@@ -200,26 +239,27 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
       </div>
       <h2 style="margin-top:0">Get the book</h2>
       <table class="buy-table">
-        <tr><td>Amazon (Kindle &amp; print)</td><td><a class="chevron" href="https://www.amazon.com/dp/B0HJQLF784" rel="noopener">Buy on Amazon <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a></td></tr>
-        <!-- D2D 上架后：把下方占位换成你的 Books2Read 通用链接（https://books2read.com/u/XXXXXX），它自动覆盖 Apple Books / Kobo / B&N 等全平台 -->
-        <tr><td>Apple Books · Kobo · B&amp;N · more</td><td><span style="color:var(--gray-text);font-size:14px">Rolling out on all major ebook platforms via Draft2Digital — link coming soon.</span></td></tr>
+        <tr><td>Kindle edition</td><td><strong style="color:var(--pine-dark)">US$0.99</strong> during the offer <span style="color:var(--gray-text);font-size:13px">(regular US$9.99)</span><br><a class="chevron" href="https://www.amazon.com/dp/B0HJQLF784" rel="noopener">Buy on Amazon <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a></td></tr>
+        <tr><td>Paperback</td><td><strong>US$19.99</strong> · not included in the ebook promotion<br><a class="chevron" href="https://www.amazon.com/dp/B0HJQLF784" rel="noopener">Buy on Amazon <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a></td></tr>
+        <tr><td>Apple Books · Kobo · B&amp;N · more</td><td><a class="chevron" href="https://books2read.com/u/bW7Kyz" rel="noopener">See current prices and available stores <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a></td></tr>
       </table>
-      <p style="font-size:14px;color:var(--gray-text)">Read it? An honest review is the single biggest way to help other parents find it: <a href="/review">leave a review on Amazon</a>.</p>
+      <p style="font-size:13px;color:var(--gray-text)">Prices, taxes, and availability may vary by store and country. The price displayed by the store prevails.</p>
+      <p style="font-size:14px;color:var(--gray-text);margin-top:14px">Already read the full book? An honest review can help another parent decide whether it is right for them: <a href="/review">leave a review on Amazon</a>.</p>
     </div>
   </div>
 
   <h2>What's inside</h2>
   <div class="step">
     <div class="step-num">1</div>
-    <div><h3>The five truths about myopia</h3><p>Why the prescription can lie and axial length never does; why "irreversible" is outdated; the dual mechanism driving your child's eye growth — the core knowledge class there was no time for in the clinic.</p></div>
+    <div><h3>The five truths about myopia</h3><p>Refraction and axial length are different measurements, each interpreted in light of examination conditions; how the eye actually grows in childhood — the core knowledge class there was no time for in the clinic.</p></div>
   </div>
   <div class="step">
     <div class="step-num">2</div>
-    <div><h3>The 6S Method, layer by layer</h3><p>Light environment, red light therapy, optical correction, near-to-far viewing, vision training, nutrition &amp; medical support — what each layer does, what the evidence says, and how to combine them with your doctor.</p></div>
+    <div><h3>6S Myopia, layer by layer</h3><p>Light environment, low-level red-light (RLRL) therapy, myopia-control lenses, near-to-far viewing, vision training, nutrition &amp; medical support — what each layer does, what the evidence says, and how to combine them with your doctor.</p></div>
   </div>
   <div class="step">
     <div class="step-num">3</div>
-    <div><h3>9 real-family case files</h3><p>From prevention at age 5½ to holding the line at high myopia — real curves, real setbacks, real outcomes. Three of them are published here with full data: <a href="/case/1/">Xiang</a>, <a href="/case/2/">Xiaojing</a>, and <a href="/case/3/">Xiaotian</a>.</p></div>
+    <div><h3>9 real-family case files in the book</h3><p>From prevention at age 5½ to holding the line at high myopia — real curves, real setbacks, real outcomes. Three of them are published here with full data: <a href="/case/1/">Xiang</a>, <a href="/case/2/">Xiaojing</a>, and <a href="/case/3/">Xiaotian</a>.</p></div>
   </div>
   <div class="step">
     <div class="step-num">4</div>
@@ -241,7 +281,8 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
   <div class="footer-inner">
     <div class="footer-links">
       <a href="/#start">Start Here</a>
-      <a href="/#method">The 6S Method</a>
+      <a href="/#method">6S Myopia</a>
+      <a href="/sample/">Free Sample</a>
       <a href="/#parents-ask">Parents Ask</a>
       <a href="/#book">The Book</a>
       <a href="/tools/">Free Tools</a>
@@ -251,9 +292,9 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
       <a href="/journal/">Journal</a>
       <a href="/research/evidence-library.html">Evidence Library</a>
       <a href="/privacy.html">Privacy Policy</a>
-      <a href="mailto:hello@6smyopia.com">hello@6smyopia.com</a>
+      <a href="mailto:6s@6smyopia.com">6s@6smyopia.com</a>
     </div>
-    <p class="footer-meta">© 2026 6S Axial Length Management · The 6S Method, developed by Linco</p>
+    <p class="footer-meta">© 2026 6S Axial Length Management · 6S Myopia, developed by Linco</p>
     <p class="footer-disclaimer">Disclaimer: This site provides educational content only and does not constitute medical advice. Always consult a qualified eye care professional about your child's individual condition before starting any intervention.</p>
   </div>
 </footer><script>
@@ -266,6 +307,7 @@ document.documentElement.classList.add('js');
   }else{els.forEach(function(el){el.classList.add('in');});}
   var INDEX=[
 // 6S-JOURNAL:START
+    {"section": "Journal", "title": "How to Read Your Child's Axial Length: Is It Normal, and How Fast Is It Growing?", "url": "/journal/how-to-read-child-axial-length-growth-rate/", "excerpt": "One scan shows where your child's eye is today. Two show how fast it grows. Learn to read both, understand reference bands, and when to see your eye doctor.", "tags": "axial length myopia progression growth rate eye tracking parents Parents Ask"},
 // 6S-JOURNAL:END
     {section:'Tools',title:'Free axial length tools',url:'/tools/',excerpt:'One-measurement percentile and two-visit annualized growth calculators.',tags:'free tools calculator percentile annualized growth rate axial length'},
     {section:'Tools',title:'Current percentile & age-18 scenario',url:'/tools/axial-length-projector.html',excerpt:'Estimate a current lane from one measurement using the original reference arrays.',tags:'percentile projector age 18 scenario current axial length cream chinese'},
@@ -284,12 +326,11 @@ document.documentElement.classList.add('js');
     {section:'Parents Ask',title:'High myopia risk — action guide',url:'/qa/high-myopia-risk-guide.html',excerpt:'Already myopic and trending high — control is the priority.',tags:'high myopia risk -6.00D 26mm control guide what to do'},
     {section:'Parents Ask',title:'Normal axial length for a 7-year-old',url:'/qa/normal-axial-length-7-year-old.html',excerpt:'Reference values by age, and how to read the report.',tags:'normal axial length 7 year old reference values age'},
     {section:'Method',title:'The 6S Method — six layers of defense',url:'/#method',excerpt:'Light, red light, optics, near-to-far, training, nutrition & medical.',tags:'6s method layers defense s1 s2 s3 s4 s5 s6'},
-    {section:'Book',title:'No More Myopia Panic — the book',url:'/#book',excerpt:'The 6S Method in print, with 9 case files and 19 tools.',tags:'book amazon no more myopia panic linco'},
-    {section:'Case Files',title:'Xiang: −1.50D to 0.00D in five months',url:'/case/1/',excerpt:'Real follow-up record: combination control cleared low myopia.',tags:'case file xiang cleared zero low myopia defocus red light real data curve'},
+    {section:'Book',title:'No More Myopia Panic — the book',url:'/#book',excerpt:'The 6S Myopia method in print, with 9 case files and 19 tools.',tags:'book amazon books2read no more myopia panic linco'},
+    {section:'Free',title:'Free 29-page book sample',url:'/sample/',excerpt:'Download the free English sample of No More Myopia Panic. No email required.',tags:'free sample book sample no more myopia panic preview 29 page pdf download'},
+    {section:'Case Files',title:'Xiang: a nine-month follow-up record',url:'/case/1/',excerpt:'Real follow-up record across nine months of combination control.',tags:'case file xiang nine month follow up low myopia defocus red light real data curve'},
     {section:'Case Files',title:'Xiaojing: six years holding the 26mm line',url:'/case/2/',excerpt:'High genetic risk, early high myopia — axial length held six years.',tags:'case file xiaojing high myopia ortho-k 26mm six years genetics real data curve'},
     {section:'Case Files',title:'Case files library',url:'/case/',excerpt:'Real families, real curves — the records behind the book.',tags:'case files library real data curves book'},
-    {section:'Case Files',title:'Xiang: −1.50D to 0.00D in five months',url:'/case/1/',excerpt:'Real follow-up record: combination control cleared low myopia.',tags:'case file xiang cleared zero low myopia defocus red light real data curve'},
-    {section:'Case Files',title:'Xiaojing: six years holding the 26mm line',url:'/case/2/',excerpt:'High genetic risk, early high myopia — axial length held six years.',tags:'case file xiaojing high myopia ortho-k 26mm six years genetics real data curve'},
     {section:'Case Files',title:'Xiaotian: never myopic at 10 — prevention works',url:'/case/3/',excerpt:'Started at 5.5 before myopia — 4.5 years later, still has reserve.',tags:'case file xiaotian prevention never myopic reserve red light outdoor real data curve'},
     {section:'Case Files',title:'Case files library',url:'/case/',excerpt:'Real families, real curves — the records behind the book.',tags:'case files library real data curves book'},
     {section:'Book',title:'Get the book — all platforms',url:'/book/',excerpt:'No More Myopia Panic: Amazon, Apple Books, Kobo and more.',tags:'book buy amazon apple books kobo draft2digital no more myopia panic'},

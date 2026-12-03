@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>No More Myopia Panic — The 6S Method | 6S Myopia</title>
+<title>No More Myopia Panic — 6S Myopia</title>
 <meta name="description" content="Your child is nearsighted? Stop panicking, start tracking. The 6S Method is a 25-year vision specialist's evidence-based system for childhood myopia — get the free Axial Length Cheat Sheet.">
 <link rel="canonical" href="https://www.6smyopia.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,8 +30,11 @@
       "description": "25 years in children's myopia prevention. Holder of China's highest national certification in optometry practice. Former visiting scholar at Pacific University College of Optometry. Creator of the 6S Method.",
       "url": "https://www.6smyopia.com/about.html",
       "sameAs": [
-        "https://www.amazon.com/author/lincolin",
-        "https://www.youtube.com/@Linco6S"
+        "https://www.amazon.com/stores/Ronglin-Linco-Lin/author/B0HJRNM9FC",
+        "https://www.wikidata.org/wiki/Q141549351",
+        "https://www.linkedin.com/in/ronglin-lin-5a7aaa439",
+        "https://www.instagram.com/linco1823/",
+        "https://www.goodreads.com/author/show/72368815"
       ]
     }
   ]
@@ -228,6 +231,19 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
   html{scroll-behavior:auto}
 }
 
+/* ---------- promo bar + mobile nav (2026-12 offer) ---------- */
+.promo-bar{background:var(--ink-green);color:#fff;text-align:center;font-size:13.5px;padding:9px 16px;letter-spacing:.01em}
+.promo-bar strong{color:var(--pine);font-weight:600}
+.promo-bar a{color:#fff;text-decoration:underline;text-underline-offset:2px;margin-left:6px}
+body.has-promo .nav{top:34px}
+body.has-promo main{padding-top:86px}
+.hamburger{display:none;background:none;border:none;cursor:pointer;padding:6px;color:var(--ink-green)}
+.mobile-menu{display:none;position:fixed;top:86px;left:0;right:0;z-index:99;background:#fff;border-bottom:1px solid var(--hairline);box-shadow:0 12px 30px rgba(0,0,0,.08);padding:12px 20px 20px}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:13px 4px;font-size:16px;color:var(--ink);border-bottom:1px solid var(--hairline)}
+.mobile-menu a:last-child{border-bottom:none}
+.mobile-menu .mm-cta{color:var(--pine-dark);font-weight:600}
+
 /* ---------- responsive ---------- */
 @media (max-width:980px){
   .bento{grid-template-columns:repeat(2,1fr)}
@@ -242,7 +258,8 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
   .path{grid-template-columns:44px 1fr auto;gap:18px}
 }
 @media (max-width:640px){
-  .nav-links li:not(:last-child){display:none}
+  .nav-links{display:none}
+  .hamburger{display:block}
   .hero-ctas{flex-direction:column;align-items:stretch}
   .hero-cta{justify-content:center}
   .hero-form{flex-direction:column;align-items:stretch;gap:6px}
@@ -254,7 +271,9 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
 }
 </style>
 </head>
-<body>
+<body class="has-promo">
+
+<div class="promo-bar" id="promoBar"><strong>Three-month Kindle offer: US$0.99</strong> · December 3, 2026–March 4, 2027 (regular US$9.99)<a href="/sample/">Get the free sample →</a></div>
 
 <nav class="nav">
   <div class="nav-inner">
@@ -265,6 +284,7 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
       <li><a href="/tools/">Tools</a></li>
       <li><a href="/data/">Data</a></li>
       <li><a href="#parents-ask">Parents Ask</a></li>
+      <li><a href="/sample/">Free Sample</a></li>
       <li><a href="#book">Book</a></li>
       <li><a class="nav-cta" href="https://app.6smyopia.com">Free Tracker</a></li>
       <li>
@@ -273,14 +293,28 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
           </button>
           <div class="search-box">
-            <input type="search" id="searchInput" placeholder="Search axial length, red light…" aria-label="Search this site" autocomplete="off">
+            <input type="search" id="searchInput" placeholder="Search axial length, sample…" aria-label="Search this site" autocomplete="off">
           </div>
           <div class="search-results" id="searchResults" role="listbox"></div>
         </div>
       </li>
     </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
   </div>
 </nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#start">Start Here</a>
+  <a href="#method">6S Myopia</a>
+  <a href="/tools/">Free Tools</a>
+  <a href="/data/">Reference Data</a>
+  <a href="#parents-ask">Parents Ask</a>
+  <a href="/sample/">Free Sample</a>
+  <a href="/journal/">Journal</a>
+  <a href="#book">The Book</a>
+  <a class="mm-cta" href="https://app.6smyopia.com">Free Tracker →</a>
+</div>
 
 <main>
 
@@ -290,15 +324,16 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
   <h1 class="reveal">No more<br>myopia panic.</h1>
   <p class="sub reveal">A calm, evidence-based system for your child's myopia — from a vision specialist who has guided 10,000+ families over 25 years, including his own two sons.</p>
   <div class="hero-ctas reveal">
-    <a class="hero-cta primary" href="/tools/axial-length-projector.html">Plot your child's lane — free tool <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
-    <a class="hero-cta ghost" href="https://app.6smyopia.com">Open the 6S tracker <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a class="hero-cta primary" href="/sample/">Download the Free Sample <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a class="hero-cta ghost" href="/book/">Get the US$0.99 Kindle Edition <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
   </div>
   <form class="hero-form reveal" action="https://assets.mailerlite.com/jsonp/2647845/forms/199135831245456781/subscribe" method="post" target="_blank" rel="noopener">
-    <input type="email" name="fields[email]" placeholder="Your email address" aria-label="Email address" autocomplete="email" requi
+    <input type="email" name="fields[email]" placeholder="Your email address" aria-label="Email address" autocomplete="email" required>
     <button type="submit">Send it free <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
   </form>
   <p class="hero-note reveal">Free: <b style="color:var(--ink-green);font-weight:500">The Parent’s Axial Length Cheat Sheet</b> — one page, the key numbers. No spam, unsubscribe anytime.</p>
-  <p class="hero-proof reveal"><b>25 years</b> · <b>10,000+ families</b> · <b>2 sons</b> myopia-free after 9 and 4.5 years · <b>9 case files</b> published with full data</p>
+  <p class="hero-proof reveal"><b>25 years</b> · <b>10,000+ families</b> · <b>2 sons</b> myopia-free after 9 and 4.5 years · <b>9 real-family case files</b> in the book</p>
+  <p class="hero-tools reveal" style="margin-top:24px;font-size:14px;color:var(--gray-text)">Just want to check the numbers? <a href="/tools/axial-length-projector.html">Plot your child's axial-length lane — free tool</a> · <a href="https://app.6smyopia.com">Open the 6S tracker</a></p>
 </header>
 
 <!-- ============ START HERE: intent paths ============ -->
@@ -350,7 +385,7 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
   <div class="container center">
     <p class="eyebrow reveal">The One Insight</p>
     <blockquote class="reveal">"The eye chart tells you how your child sees <em>today</em>. Axial length tells you where their eyes are <em>going</em>. Parents who track the second number never panic about the first."</blockquote>
-    <p class="attr reveal">— Linco, creator of the 6S Method</p>
+    <p class="attr reveal">— Linco, creator of 6S Myopia</p>
     <a class="chevron reveal" href="/qa/what-is-axial-length.html">What is axial length? <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
   </div>
 </section>
@@ -359,7 +394,7 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
 <section class="section section-gray" id="method">
   <div class="container">
     <div class="center reveal">
-      <p class="eyebrow">The 6S Method</p>
+      <p class="eyebrow">6S Myopia</p>
       <h2>Not one magic device.<br>Six layers of defense.</h2>
       <p class="sub" style="margin:0 auto">Myopia isn't caused by one thing, and it can't be stopped by one thing. Six evidence-based modules, combined into one personalized plan.</p>
     </div>
@@ -371,12 +406,12 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
       </div>
       <div class="tile reveal">
         <div class="tile-s">S2</div>
-        <div class="tile-name">Red Light Therapy</div>
-        <div class="tile-desc">Minutes a day of low-level red light, shown in studies to slow axial elongation.</div>
+        <div class="tile-name">Low-Level Red-Light (RLRL) Therapy</div>
+        <div class="tile-desc">Minutes a day of low-level red light, shown in studies to slow axial elongation — under professional guidance and monitoring.</div>
       </div>
       <div class="tile reveal">
         <div class="tile-s">S3</div>
-        <div class="tile-name">Optical Correction</div>
+        <div class="tile-name">Myopia-Control Lenses</div>
         <div class="tile-desc">Defocus lenses and ortho-k that actively manage growth, not just correct it.</div>
       </div>
       <div class="tile reveal">
@@ -443,6 +478,12 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
       <h2>New from 6S</h2>
     </div>
     <div class="latest-list">
+      <a class="latest-item reveal" href="/sample/">
+        <span class="latest-date">2026-12-03</span>
+        <span class="latest-tag">Free</span>
+        <span class="latest-title">Download the free 29-page sample of No More Myopia Panic</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2E9C8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
 <!-- LATEST:START（此标记之间的内容由 scripts/build_latest.py 根据 updates.json 自动生成，请勿手改） -->
     <!-- 6S-JOURNAL-LATEST:START -->
       <a class="latest-item reveal" href="/journal/how-to-read-child-axial-length-growth-rate/">
@@ -461,7 +502,7 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
       <a class="latest-item reveal" href="/case/1/">
           <span class="latest-date">2026-09-01</span>
           <span class="latest-tag">Case</span>
-          <span class="latest-title">Case File: Xiang — from −1.50D to 0.00D in nine months</span>
+          <span class="latest-title">Case File: Xiang — a nine-month follow-up record</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2E9C8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
       </a>
       <a class="latest-item reveal" href="/research/dims-five-year-data.html">
@@ -483,7 +524,8 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
     <div class="book-grid">
       <div class="reveal">
         <h2>No More<br>Myopia Panic</h2>
-        <p style="color:rgba(255,255,255,.72);font-size:17px;max-width:520px;line-height:1.6;">The 6S Method for Preventing and Controlling Your Child's Nearsightedness — a 25-year vision specialist's guide to axial length management. Your first 24 hours, and your next ten years.</p>
+        <p style="color:rgba(255,255,255,.72);font-size:17px;max-width:520px;line-height:1.6;">6S Myopia for Preventing and Controlling Your Child's Nearsightedness — a 25-year vision specialist's guide to axial length management. Your first 24 hours, and your next ten years.</p>
+        <p style="color:var(--pine);font-size:15px;font-weight:600;margin-top:14px">Three-month Kindle offer: US$0.99 · December 3, 2026–March 4, 2027</p>
         <ul class="book-points">
           <li><b>The five truths about myopia</b> — why "glasses make it worse" is a dangerous myth</li>
           <li><b>9 complete real-family case files</b> — find the family that looks like yours</li>
@@ -492,11 +534,12 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
         </ul>
       </div>
       <div class="book-card reveal">
-        <div class="book-title">The method in this book, made trackable.</div>
-        <p class="book-sub">Every reader gets <b style="color:#fff">12 months of the Pro axial-length tracker free</b> — unlimited records, percentile analysis, and follow-up reminders. The code is inside the book.</p>
-        <span class="book-badge">Book + 1 year of Pro — one purchase</span>
+        <div class="book-title">Not sure yet? Start with the free sample.</div>
+        <p class="book-sub">Read 29 pages of the book free — no email required. Then decide if the complete edition is right for your family.</p>
+        <span class="book-badge">Kindle US$0.99 · Paperback US$19.99</span>
         <div class="book-cta">
-          <a class="chevron" href="https://www.amazon.com/dp/B0HJQLF784">Get the book on Amazon <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
+          <a class="chevron" href="/sample/">Download the free sample <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
+          <a class="chevron" href="/book/">View all store options <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
         </div>
       </div>
     </div>
@@ -508,7 +551,7 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
   <p class="eyebrow reveal">One Last Thing</p>
   <h2 class="reveal">Start with the numbers.<br>The panic takes care of itself.</h2>
   <form class="hero-form reveal" action="https://assets.mailerlite.com/jsonp/2647845/forms/199135831245456781/subscribe" method="post" target="_blank" rel="noopener">
-    <input type="email" name="fields[email]" placeholder="Your email address" aria-label="Email address" autocomplete="email" requi
+    <input type="email" name="fields[email]" placeholder="Your email address" aria-label="Email address" autocomplete="email" required>
     <button type="submit">Send it free <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
   </form>
 </section>
@@ -519,8 +562,9 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
   <div class="footer-inner">
     <div class="footer-links">
       <a href="#start">Start Here</a>
-      <a href="#method">The 6S Method</a>
+      <a href="#method">6S Myopia</a>
       <a href="#parents-ask">Parents Ask</a>
+      <a href="/sample/">Free Sample</a>
       <a href="#book">The Book</a>
       <a href="/tools/">Free Tools</a>
       <a href="/data/">Reference Data</a>
@@ -529,9 +573,9 @@ footer{border-top:1px solid var(--hairline);padding:40px 24px 48px}
       <a href="/journal/">Journal</a>
       <a href="/research/evidence-library.html">Evidence Library</a>
       <a href="/privacy.html">Privacy Policy</a>
-      <a href="mailto:hello@6smyopia.com">hello@6smyopia.com</a>
+      <a href="mailto:6s@6smyopia.com">6s@6smyopia.com</a>
     </div>
-    <p class="footer-meta">© 2026 6S Axial Length Management · The 6S Method, developed by Linco</p>
+    <p class="footer-meta">© 2026 6S Axial Length Management · 6S Myopia, developed by Linco</p>
     <p class="footer-disclaimer">Disclaimer: This site provides educational content only and does not constitute medical advice. Always consult a qualified eye care professional about your child's individual condition before starting any intervention.</p>
   </div>
 </footer>
@@ -567,11 +611,12 @@ document.documentElement.classList.add('js');
     {section:'Start Here',title:'Understand what is happening',url:'/qa/what-is-axial-length.html',excerpt:'The one number that matters more than the eye chart.',tags:'axial length eye chart number understand start'},
     {section:'Start Here',title:'Comparing treatments',url:'/qa/ortho-k-vs-defocus-lenses.html',excerpt:'Ortho-k, defocus lenses, red light, atropine — honest comparison.',tags:'ortho-k defocus lenses red light atropine comparison treatment'},
     {section:'Start Here',title:'Already in treatment — track it',url:'https://app.6smyopia.com',excerpt:'Free axial length tracking: is the treatment working?',tags:'track tracker app free treatment working trend'},
-    {section:'Method',title:'The 6S Method — six layers of defense',url:'#method',excerpt:'Light, red light, optics, near-to-far, training, nutrition & medical.',tags:'6s method layers defense s1 s2 s3 s4 s5 s6'},
+    {section:'Method',title:'6S Myopia — six layers of defense',url:'#method',excerpt:'Light, red light, optics, near-to-far, training, nutrition & medical.',tags:'6s method layers defense s1 s2 s3 s4 s5 s6'},
+    {section:'Free',title:'Free 29-page book sample',url:'/sample/',excerpt:'Download the free English sample of No More Myopia Panic. No email required.',tags:'free sample book sample no more myopia panic preview 29 page pdf download'},
     {section:'Parents Ask',title:'Normal axial length for a 7-year-old',url:'/qa/normal-axial-length-7-year-old.html',excerpt:'Reference values by age, and how to read the report.',tags:'normal axial length 7 year old reference values age'},
     {section:'Parents Ask',title:'Is red light therapy safe?',url:'/qa/red-light-therapy-safety.html',excerpt:'What the evidence says about low-level red light.',tags:'red light therapy safety rlrl evidence'},
-    {section:'Book',title:'No More Myopia Panic — the book',url:'#book',excerpt:'The 6S Method in print, with 9 case files and 19 tools.',tags:'book amazon no more myopia panic linco'},
-    {section:'Case Files',title:'Xiang: −1.50D to 0.00D in five months',url:'/case/1/',excerpt:'Real follow-up record: combination control cleared low myopia.',tags:'case file xiang cleared zero low myopia defocus red light real data curve'},
+    {section:'Book',title:'No More Myopia Panic — the book',url:'#book',excerpt:'The 6S Myopia method in print, with 9 case files and 19 tools.',tags:'book amazon books2read no more myopia panic linco'},
+    {section:'Case Files',title:'Xiang: a nine-month follow-up record',url:'/case/1/',excerpt:'Real follow-up record across nine months of combination control.',tags:'case file xiang nine month follow up low myopia defocus red light real data curve'},
     {section:'Case Files',title:'Xiaojing: six years holding the 26mm line',url:'/case/2/',excerpt:'High genetic risk, early high myopia — axial length held six years.',tags:'case file xiaojing high myopia ortho-k 26mm six years genetics real data curve'},
     {section:'Case Files',title:'Xiaotian: never myopic at 10 — prevention works',url:'/case/3/',excerpt:'Started at 5.5 before myopia — 4.5 years later, still has reserve.',tags:'case file xiaotian prevention never myopic reserve red light outdoor real data curve'},
     {section:'Case Files',title:'Case files library',url:'/case/',excerpt:'Real families, real curves — the records behind the book.',tags:'case files library real data curves book'},
@@ -579,6 +624,15 @@ document.documentElement.classList.add('js');
     {section:'Free',title:'Axial Length Cheat Sheet',url:'/cheat-sheet/',excerpt:'One free page: the key numbers every parent should know.',tags:'cheat sheet free download email axial length numbers'},
     {section:'Free',title:'Axial Length Cheat Sheet',url:'/',excerpt:'One free page: the key numbers every parent should know.',tags:'cheat sheet free pdf download email'}
   ];
+  // mobile menu
+  var hamburger=document.getElementById('hamburger'),mobileMenu=document.getElementById('mobileMenu');
+  if(hamburger&&mobileMenu){
+    hamburger.addEventListener('click',function(){
+      var open=mobileMenu.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded',open);
+    });
+    mobileMenu.addEventListener('click',function(e){if(e.target.tagName==='A'){mobileMenu.classList.remove('open');hamburger.setAttribute('aria-expanded','false');}});
+  }
   var nav=document.getElementById('navSearch'),
       toggle=document.getElementById('searchToggle'),
       input=document.getElementById('searchInput'),

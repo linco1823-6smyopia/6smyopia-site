@@ -13,6 +13,7 @@
 | `6smyopia.com/case` | `/case/` 案例库索引页 | KDP 版 + D2D 版：第 14 章工具箱或后记（可选，只印一次） | 待印刷 | 索引页，日后新增案例自动在此出现 |
 | `6smyopia.com/case/3` | `/case/3/` 静态案例页（Xiaotian：5 岁半开始预防，10 岁未近视） | KDP 版 + D2D 版：第 6 章红光故事 Xiaotian 小节末尾；平装重印：QR 码 | 待印刷 | 页已建成 2026-09-22，规则同 /case/1 |
 | `6smyopia.com/cheat-sheet` | `/cheat-sheet/` 邮件订阅落地页 | KDP 版 + D2D 版：书尾钩子 | 页已建成 2026-09-22（接 MailerLite，与首页同一表单） | 永远指向自己网站 |
+| `6smyopia.com/sample` | `/sample/` 永久免费样章页（29页英文 PDF） | D2D 版书尾 / KDP 版可放可不放；社媒与邮件 | 页已建成 2026-12-03；PDF 存 `/downloads/no-more-myopia-panic-free-sample.pdf` | 永久入口，不删除、不改作其他用途；促销期过后样章与 PDF 长期保留 |
 | `6smyopia.com/book` | `/book/` 书籍落地页（Amazon + D2D 全平台入口 + Book Schema） | D2D 版书尾（替代一切 Amazon 链接）；KDP 版可放可不放 | 页已建成 2026-09-22；D2D Books2Read 通用链接上架后需替换占位 | Apple Books 拒审 Amazon 链接，D2D 版只放这条 |
 | `6smyopia.com/review` | 301 → `https://www.amazon.com/dp/B0HJQLF784` | 仅 KDP 版书尾（评论请求）；平装重印可用 | 兜底页建成（/review/index.html），Nginx 301 规则已写入 deploy/nginx-6smyopia.conf，待服务器启用 | **不挂 Amazon Associates 联盟标签**（联盟协议禁止出现在电子书中）；ASIN 变了只改服务器端 301 + 兜底页 3 处链接 |
 | `6smyopia.com/app` | 301 → `app.6smyopia.com` | 书内工具指引处 | 兜底页已建成 | Nginx 301 规则待配置（当前为 meta refresh 兜底页） |
@@ -24,6 +25,7 @@
 | 2026-09 | 建立登记簿；/case/1、/case/2 落地页上线（真实随访数据） | — |
 | 2026-09-21 | 测试自动部署成功（test: auto deploy works） | Linco |
 | 2026-09-22 | /case/3（Xiaotian）、/book、/cheat-sheet 落地页建成；/review Nginx 规则与兜底页就绪 | — |
+| 2026-12-03 | /sample 免费样章页 + 29 页 PDF 建成；Kindle 三个月促销上线 | WorkBuddy |
 
 ## 新增短链流程
 
