@@ -141,6 +141,12 @@ p{margin-bottom:1.2em}
 .chevron{display:inline-flex;align-items:center;gap:6px;font-size:17px;font-weight:500;color:var(--pine-dark)}
 .chevron svg{transition:transform .25s cubic-bezier(.4,0,.2,1)}
 .chevron:hover svg{transform:translateX(4px)}
+.store-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;border-radius:999px;background:var(--pine-dark);color:#fff;font-size:15.5px;font-weight:600;text-decoration:none;transition:background .2s}
+.store-btn:hover{background:var(--ink-green)}
+.store-btn.ghost{background:#fff;color:var(--ink-green);border:1.5px solid var(--hairline)}
+.store-btn.ghost:hover{border-color:var(--pine)}
+.store-ctas{display:flex;gap:14px;flex-wrap:wrap;margin:4px 0 26px}
+@media(max-width:640px){.store-ctas{flex-direction:column}.store-btn{width:100%}}
 .cta-band .chevron{color:var(--pine)}
 .related{padding:0 24px 100px}
 .related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1024px;margin:32px auto 0}
@@ -221,7 +227,7 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
   <p class="breadcrumb"><a href="/">Home</a> › The Book</p>
   <p class="eyebrow">The Book</p>
   <h1>No More Myopia Panic.</h1>
-  <p class="context-note">The complete 6S Myopia method in print — by Linco, a vision specialist who has guided 10,000+ families over 25 years, including his own two sons.</p>
+  <p class="context-note">A practical guide for parents after a child's myopia diagnosis. Understand the eye exam, prepare questions for your next visit, and keep track of follow-up results.</p>
 
   <div class="promo-banner" style="background:var(--ink-green);color:#fff;border-radius:var(--radius-md);padding:20px 26px;margin-bottom:32px">
     <strong style="font-size:16px">Three-month Kindle offer: US$0.99</strong>
@@ -231,20 +237,23 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
   <div class="book-grid">
     <div>
       <img class="book-cover" src="/images/book-cover.jpg" alt="Cover of No More Myopia Panic by Linco" width="300" height="480">
-      <p style="margin-top:16px"><a class="chevron" href="/sample/">Download the free sample <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a></p>
+      <p style="margin-top:16px"><a class="chevron" href="/sample/">Read the Free Sample <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a></p>
     </div>
     <div>
       <div class="answer-box" style="margin-bottom:32px">
-        <strong>A calm, evidence-based system for your child's myopia.</strong> Six defense layers organized around the one number that matters — axial length — with 9 real-family case files, 19 ready-to-use tools, and the 30-20-10 rule your family can start tonight.
+        <strong>A calm, evidence-based system for your child's myopia.</strong> Six defense layers organized around axial length — a follow-up measure to discuss alongside the eye exam — with 9 real-family case files, 19 ready-to-use tools, and the 30-20-10 rule your family can start tonight.
       </div>
       <h2 style="margin-top:0">Get the book</h2>
+      <div class="store-ctas">
+        <a class="store-btn" href="https://books2read.com/u/bW7Kyz" rel="noopener">Choose a Store <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
+        <a class="store-btn ghost" href="https://www.amazon.com/dp/B0HJQLF784" rel="noopener">Buy on Amazon <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
+      </div>
       <table class="buy-table">
         <tr><td>Kindle edition</td><td><strong style="color:var(--pine-dark)">US$0.99</strong> during the offer <span style="color:var(--gray-text);font-size:13px">(regular US$9.99)</span><br><a class="chevron" href="https://www.amazon.com/dp/B0HJQLF784" rel="noopener">Buy on Amazon <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a></td></tr>
         <tr><td>Paperback</td><td><strong>US$19.99</strong> · not included in the ebook promotion<br><a class="chevron" href="https://www.amazon.com/dp/B0HJQLF784" rel="noopener">Buy on Amazon <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a></td></tr>
         <tr><td>Apple Books · Kobo · B&amp;N · more</td><td><a class="chevron" href="https://books2read.com/u/bW7Kyz" rel="noopener">See current prices and available stores <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a></td></tr>
       </table>
       <p style="font-size:13px;color:var(--gray-text)">Prices, taxes, and availability may vary by store and country. The price displayed by the store prevails.</p>
-      <p style="font-size:14px;color:var(--gray-text);margin-top:14px">Already read the full book? An honest review can help another parent decide whether it is right for them: <a href="/review">leave a review on Amazon</a>.</p>
     </div>
   </div>
 
@@ -263,7 +272,7 @@ footer{border-top:1px solid var(--hairline);padding:48px 24px 64px;background:#f
   </div>
   <div class="step">
     <div class="step-num">4</div>
-    <div><h3>19 ready-to-use tools</h3><p>Contracts, charts, point cards, and the family eye-care toolbox — plus free lifetime access to the <a href="https://app.6smyopia.com">6S axial-length tracker</a> to record every follow-up.</p></div>
+    <div><h3>19 ready-to-use tools</h3><p>Contracts, charts, point cards, and the family eye-care toolbox — plus the free <a href="https://app.6smyopia.com">6S axial-length tracker</a> to record follow-up measurements. An optional Pro subscription adds unlimited records, percentile analysis and follow-up reminders.</p></div>
   </div>
 
   <p class="byline">By <a href="/about.html" rel="author">Linco</a> · Ronglin "Linco" Lin · Holder of China's highest national certification in optometry practice, former visiting scholar at Pacific University College of Optometry.</p>
@@ -319,7 +328,7 @@ document.documentElement.classList.add('js');
     {section:'Research',title:'5+ years of defocus-lens data',url:'/research/dims-five-year-data.html',excerpt:'The long-term DIMS and Stellest evidence, translated for parents.',tags:'dims hal stellest five year long term research fda defocus'},
     {section:'Research',title:'Evidence Library: 98 studies, annotated',url:'/research/evidence-library.html',excerpt:'98 scientific references across 10 topics, 87 with DOI links, each annotated in plain language.',tags:'evidence references studies doi bibliography peer reviewed research library papers citations'},
     {section:'Start Here',title:'Just failed a vision screening',url:'/qa/failed-vision-screening-first-24-hours.html',excerpt:'Three things to do in the first 24 hours — and three to never do.',tags:'failed vision screening panic 24 hours school notice start'},
-    {section:'Start Here',title:'Understand what is happening',url:'/qa/what-is-axial-length.html',excerpt:'The one number that matters more than the eye chart.',tags:'axial length eye chart number understand start'},
+    {section:'Start Here',title:'Understand what is happening',url:'/qa/what-is-axial-length.html',excerpt:'How axial length complements the eye chart.',tags:'axial length eye chart number understand start'},
     {section:'Start Here',title:'Comparing treatments',url:'/qa/ortho-k-vs-defocus-lenses.html',excerpt:'Ortho-k, defocus lenses, red light, atropine — honest comparison.',tags:'ortho-k defocus lenses red light atropine comparison treatment'},
     {section:'Start Here',title:'Already in treatment — track it',url:'https://app.6smyopia.com',excerpt:'Free axial length tracking: is the treatment working?',tags:'track tracker app free treatment working trend'},
     {section:'Parents Ask',title:'Myopia warning — what to do now',url:'/qa/myopia-warning-what-to-do.html',excerpt:'A warning is not a diagnosis. Confirm, act, re-measure in 90 days.',tags:'myopia warning tracker yellow red what to do action guide prevention 30-20-10 rule outdoor'},
