@@ -38,11 +38,15 @@
         }
         document.body.classList.add('configured');
         const script=document.createElement('script');
-        script.src='https://cdn.jsdelivr.net/npm/decap-cms@^3.17.0/dist/decap-cms.js';
+        script.src='/admin/decap-cms.js';
         script.onload=function(){
           window.CMS.registerPreviewStyle('/assets/journal.css');
         };
-        script.onerror=function(){document.body.classList.remove('configured');diagnostic.textContent='Decap CMS 加载失败，请检查网络后刷新。';};
+        script.onerror=function(){
+          if(script.dataset.fallback){document.body.classList.remove('configured');diagnostic.textContent='Decap CMS 加载失败，请检查网络后刷新。';return;}
+          script.dataset.fallback='1';
+          script.src='https://fastly.jsdelivr.net/npm/decap-cms@3.17.0/dist/decap-cms.js';
+        };
         document.head.appendChild(script);
       }catch(error){
         diagnostic.textContent='配置读取失败：'+error.message;
